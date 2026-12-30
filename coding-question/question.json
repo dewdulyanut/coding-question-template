@@ -1,0 +1,7 @@
+{
+  "title": "Sum of Two Numbers",
+  "description": "Write a function that returns the sum of two integers.\n\nGiven two integers `a` and `b`, return `a + b`.\n\n**Example**\n\n```\nadd(2, 3) => 5\nadd(-1, 1) => 0\n```",
+  "level": "beginner",
+  "estimated_time_minute": 5,
+  "tags": ["math", "arithmetic", "warm-up"]
+}
